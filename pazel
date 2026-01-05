@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>פאזל האמונה</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: "David", "Times New Roman", serif;
+      background: #f7f4ef;
+      color: #2b2b2b;
+      margin: 0;
+      line-height: 1.8;
+    }
+    header {
+      background: #3b2f2f;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      background: #e6dfd3;
+      padding: 10px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #3b2f2f;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #3b2f2f;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+    blockquote {
+      background: #fff;
+      border-right: 4px solid #3b2f2f;
+      padding: 15px;
+      margin: 20px 0;
+      font-style: italic;
+    }
+    img {
+      max-width: 100%;
+      display: block;
+      margin: 20px auto;
+      border: 1px solid #ccc;
+    }
+    footer {
+      background: #3b2f2f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>פאזל האמונה</h1>
+  <p>הדרך הקלה להגיע לאמונה בבורא ובתורת ישראל</p>
+</header>
+
+<nav>
+  <a href="index.html">בית</a>
+  <a href="archaeology.html">ארכיאולוגיה</a>
+  <a href="prophecy.html">נבואות</a>
+  <a href="science.html">מדע</a>
+  <a href="summary.html">סיכום</a>
+</nav>
+
+<section id="intro">
+  <h2>הקדמה</h2>
+  <p>
+    לפני זמן מה פגש אותי אדם וביקש ממני: "להוכיח לו שיש אלוקים" – אם אפשר בכמה דקות.
+    עניתי לו שאשמח, אך בתנאי שיוכיח לי קודם את תורת היחסות של איינשטיין.
+  </p>
+  <p>
+    האמונה איננה הוכחה אחת בודדת, אלא <strong>פאזל</strong>. כל חלק – ארכיאולוגיה, היסטוריה,
+    נבואות ומדע – מצטרף לאחרים, עד שהתמונה כולה מתבהרת.
+  </p>
+  <p>
+    תורת החסידות מלמדת שיהודי נולד עם אמונה טבעית, אך לעיתים היא מתכסה ב"וירוסים" של מידע
+    שגוי והשפעות חיצוניות. ספר ואתר זה נועדו להסיר את המסכים – ולגלות את הידיעה הברורה
+    בקיומו של הבורא ובאמת תורת ישראל.
+  </p>
+</section>
+
+<section id="archaeology">
+  <h2>הוכחות מארכיאולוגיה</h2>
+  <p>פפירוס איפוור וממצאים נוספים המאשרים את יציאת מצרים.</p>
+  <img src="images/ipuwer.jpg" alt="פפירוס איפוור" />
+  <blockquote>
+    "הנהר הוא דם... אנשים צמאים בגלל הדם"
+  </blockquote>
+</section>
+
+<section id="prophecy">
+  <h2>נבואות שהתגשמו</h2>
+  <p>ממגילת אסתר ועד השואה – נבואות מדויקות לאורך אלפי שנים.</p>
+  <img src="images/megilat-esther.jpg" alt="מגילת אסתר" />
+</section>
+
+<section id="science">
+  <h2>מדע והתורה</h2>
+  <p>
+    גיל הירח, התפתחות המדע, וברית המילה – ידע מדויק הרבה לפני זמנו.
+  </p>
+</section>
+
+<section id="summary">
+  <h2>סיכום</h2>
+  <p>
+    כאשר כל החלקים מתחברים – מתגלה התמונה השלמה:
+    אמונה עמוקה, מחוברת לשכל ולמציאות.
+  </p>
+</section>
+
+<footer>
+  <p>© פאזל האמונה</p>
+</footer>
+
+</body>
+</html>
